@@ -48,7 +48,9 @@ Thumbs.db
 # ==========================================
 # Week 2 - Ignore everything except these files
 # ==========================================
-RAG/*
-!RAG/app.py
-!RAG/requirements.txt
-!RAG/README.md
+week2-rag/*
+!week2-rag/app.py
+!week2-rag/requirements.txt
+!week2-rag/README.md
+
+.gradio/
