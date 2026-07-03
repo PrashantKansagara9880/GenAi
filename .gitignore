@@ -54,3 +54,13 @@ RAG/*
 !RAG/README.md
 
 .gradio/
+
+# ==========================================
+# Week 3 - Ignore everything except these files
+# ==========================================
+AI Agent/*
+!AI Agent/app.py
+!AI Agent/requirements.txt
+!AI Agent/README.md
+!AI Agent/tools.py
+!AI Agent/agent.py
